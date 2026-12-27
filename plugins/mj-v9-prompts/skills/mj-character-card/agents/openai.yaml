@@ -1,0 +1,4 @@
+interface:
+  display_name: "MJ V9 三格角色资产卡"
+  short_description: "一段提示词直出正面、背面、正脸特写三格角色卡，并支持反复微调"
+  default_prompt: "使用 $mj-character-card，根据我的角色描述写一条可直接贴进 Midjourney V9 的三格角色资产卡提示词。"

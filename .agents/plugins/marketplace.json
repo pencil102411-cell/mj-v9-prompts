@@ -1,0 +1,20 @@
+{
+  "name": "mj-v9-tools",
+  "interface": {
+    "displayName": "MJ V9 提示词工具"
+  },
+  "plugins": [
+    {
+      "name": "mj-v9-prompts",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mj-v9-prompts"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creative Tools"
+    }
+  ]
+}

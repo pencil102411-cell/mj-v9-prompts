@@ -1,0 +1,35 @@
+{
+  "name": "mj-v9-prompts",
+  "version": "1.0.0",
+  "description": "Midjourney V9 提示词工具：角色资产卡、场景图、分镜单帧。包含两个 skill，一次安装、一起更新，说需求就会用到对应的那个。",
+  "author": {
+    "name": "pencil102411-cell",
+    "url": "https://github.com/pencil102411-cell"
+  },
+  "homepage": "https://github.com/pencil102411-cell/mj-v9-prompts",
+  "repository": "https://github.com/pencil102411-cell/mj-v9-prompts",
+  "keywords": [
+    "Midjourney",
+    "MJ V9",
+    "角色资产卡",
+    "场景图",
+    "分镜单帧",
+    "提示词",
+    "真人影视",
+    "仙侠"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "MJ V9 提示词",
+    "shortDescription": "MJ V9 角色资产卡、场景图和分镜单帧",
+    "longDescription": "为 Midjourney V9 写可以直接粘贴的提示词。角色资产卡：一段提示词直出正面、背面、正脸特写三格卡。场景图和分镜单帧：先建场景设定表，再出主图、换角度、换光线，每个镜头一张图，画幅 16:9 或 21:9。",
+    "developerName": "pencil102411-cell",
+    "category": "Creative Tools",
+    "capabilities": [],
+    "defaultPrompt": [
+      "用 MJ 给这个角色做一张三格角色资产卡。",
+      "用 MJ 出这个场景的空镜主图。",
+      "把这段剧情拆成分镜，每镜一条 MJ 提示词。"
+    ]
+  }
+}

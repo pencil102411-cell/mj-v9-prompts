@@ -1,0 +1,22 @@
+{
+  "name": "mj-v9-prompts",
+  "displayName": "MJ V9 提示词",
+  "version": "1.0.0",
+  "description": "Midjourney V9 提示词工具：角色资产卡、场景图、分镜单帧。包含两个 skill，一次安装、一起更新，说需求就会用到对应的那个。",
+  "author": {
+    "name": "pencil102411-cell",
+    "url": "https://github.com/pencil102411-cell"
+  },
+  "homepage": "https://github.com/pencil102411-cell/mj-v9-prompts",
+  "repository": "https://github.com/pencil102411-cell/mj-v9-prompts",
+  "keywords": [
+    "Midjourney",
+    "MJ V9",
+    "角色资产卡",
+    "场景图",
+    "分镜单帧",
+    "提示词",
+    "真人影视",
+    "仙侠"
+  ]
+}
