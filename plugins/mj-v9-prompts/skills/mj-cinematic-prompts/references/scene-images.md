@@ -28,7 +28,7 @@
 
 **媒介 + 景别机位 + 空的什么地方 → 近处、中间、远处各有什么 → 路或视线往哪走 → 主光从哪来、落在哪、哪里暗 → 颜色 → 材质和空气 → 颗粒（用户选了才写）→ 参数**
 
-- **开头**：`Live-action film still, wide eye-level shot from the doorway of an empty …`。机位写成“人站在哪往哪看”，比单写 `wide angle` 有用。
+- **开头**：选清晰写 `Live-action cinematic frame, shot on a digital cinema camera, wide eye-level shot from the doorway of an empty …`；选颗粒才写 `Live-action film still, …`。机位写成“人站在哪往哪看”，比单写 `wide angle` 有用。
 - **三层**：近处放一样能框住画面或给尺度的东西，中间是主体，远处是一两层变淡的大形。不是每张都要写满三层，但要看得出纵深。
 - **路径**：门、走廊、桥、桌子的走向把视线带到主体。
 - **尺度**：没有人的画面，用门、台阶、栏杆、椅子、船给尺度，不加小人。
